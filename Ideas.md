@@ -16,7 +16,6 @@ Some of properties of test that should be possible to configure:
 - body of request
 - number of threads (default 1)
 - duration of test (default 10s)
-- threshold of errors to stop test (default 20%)
 - file of configuration
 - file of body
 - file oj json
